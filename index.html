@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Portfolio Creator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Online Portfolio Creator</h1>
+    
+    <form id="portfolioForm">
+      <label>Name: <input type="text" id="name" required></label><br>
+      <label>Email: <input type="email" id="email" required></label><br>
+      <label>About Me:<br><textarea id="about" rows="4"></textarea></label><br>
+      <label>Skills (comma separated): <input type="text" id="skills"></label><br>
+      <label>Projects:<br><textarea id="projects" rows="8"></textarea></label><br>
+
+      <button type="submit">Generate Portfolio</button>
+    </form>
+
+    <div id="portfolioOutput"></div>
+    <button id="downloadBtn" style="display:none;">Download HTML</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
